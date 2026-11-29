@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-07-19T17:08:09.006492+00:00",
+  "status": "passed",
+  "training_script_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\train_sst2_distilbert.py",
+  "training_script_sha256": "030e1a3c1d7e8bafebdafed1c35f04dbc541abb29c2620a6f4401de05166a80d",
+  "archived_attempts": [
+    {
+      "run_id": "sst2_distilbert_e2_fp16_seed42",
+      "previous_state": "interrupted_running_state",
+      "archived_utc": "2026-07-19T16:20:27.604137+00:00",
+      "archived_run_directory": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\failed_runs\\sst2_distilbert_e2_fp16_seed42_interrupted_20260719T162027Z",
+      "archived_launch_record": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\launch_records\\interrupted\\sst2_distilbert_e2_fp16_seed42_launch_interrupted_20260719T162027Z.json"
+    }
+  ],
+  "completed_runs": [
+    {
+      "run_id": "sst2_distilbert_e1_fp16_seed42",
+      "epochs": 1,
+      "final_training_loss": 0.23971429240162892,
+      "final_validation_loss": 0.19177632749781479,
+      "final_validation_accuracy": 0.937,
+      "final_validation_macro_f1": 0.9363030818267597,
+      "total_amp_retries": 3,
+      "artifact_count": 9,
+      "artifact_bundle_sha256": "85f7f207a14acdc4b09266f5aa43420780d4a7f5ed7f416407aebf293d0c79fb",
+      "elapsed_seconds": 591.6516704999958
+    },
+    {
+      "run_id": "sst2_distilbert_e2_fp16_seed42",
+      "epochs": 2,
+      "final_training_loss": 0.12602876380787853,
+      "final_validation_loss": 0.2142857352955616,
+      "final_validation_accuracy": 0.945,
+      "final_validation_macro_f1": 0.9443238668115137,
+      "total_amp_retries": 5,
+      "artifact_count": 10,
+      "artifact_bundle_sha256": "3890f15e9aecd49d3c04ceb7b5eb1a16b62110911a2b54ebe12f42aee1adc67f",
+      "elapsed_seconds": 1144.1504251000001
+    },
+    {
+      "run_id": "sst2_distilbert_e3_fp16_seed42",
+      "epochs": 3,
+      "final_training_loss": 0.08341985842583273,
+      "final_validation_loss": 0.24908233409019886,
+      "final_validation_accuracy": 0.946,
+      "final_validation_macro_f1": 0.9453040575799987,
+      "total_amp_retries": 7,
+      "artifact_count": 11,
+      "artifact_bundle_sha256": "9bf8fa2806d9ad6c87625951c1d2e34aa68ad4ace7b6f148e00b6417ca841312",
+      "elapsed_seconds": 1702.9764837000002
+    }
+  ],
+  "protected_data_access": {
+    "final_utility_test_accessed": false,
+    "attack_calibration_manifest_accessed": false,
+    "attack_test_manifest_accessed": false
+  }
+}

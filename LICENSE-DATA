@@ -1,0 +1,29 @@
+Copyright (c) 2026 Muhammad Abusaqer
+
+The result files in results/ and the split records in data_splits/ are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Legal code:      https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: please cite the paper listed in README.md and CITATION.cff.
+
+The license covers the work of this study: record identifiers, partition and
+attack-pool assignments, normalized-text hashes, model outputs, attack scores,
+metrics, checksums, run records, the fitted TF-IDF and Logistic Regression model
+files, and figures.
+
+It does not cover:
+
+- The SST-2 sentences and labels, which come from the Stanford Sentiment Treebank
+  as distributed in GLUE and remain under their original terms. The sentences are
+  not included in this repository; scripts/restore_sst2_text.py rebuilds the
+  affected files from the public dataset.
+- The DistilBERT configuration and tokenizer files in
+  results/sst2_distilbert/runs/*/final_model/. They were saved from the
+  fine-tuned models of distilbert-base-uncased (revision
+  12040accade4e8a0f71eabdb258fecc2e7e948be), which is licensed under the Apache
+  License, Version 2.0; they remain under that license (see LICENSE-APACHE-2.0).
+
+The code in src/ and scripts/ is licensed separately under the MIT License (see
+LICENSE).

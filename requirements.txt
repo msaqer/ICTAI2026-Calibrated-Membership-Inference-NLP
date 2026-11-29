@@ -1,0 +1,20 @@
+# Packages of the environment that produced the reported results (Python 3.13.9 on
+# Windows 11), pinned to the versions installed there. The DistilBERT steps also
+# need PyTorch with CUDA: the study used torch 2.12.1+cu132 (CUDA 13.2 build).
+# Install the CUDA build for your platform first: https://pytorch.org/get-started/locally/
+# scripts/verify_paper_numbers.py needs only the packages in requirements-verify.txt.
+torch==2.12.1
+transformers==5.3.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==1.23.0
+datasets==4.8.4
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+pyarrow==23.0.1
+matplotlib==3.10.8
+PyYAML==6.0.3

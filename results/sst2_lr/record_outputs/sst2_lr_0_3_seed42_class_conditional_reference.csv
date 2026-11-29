@@ -1,0 +1,3 @@
+class_label,reference_membership_label,reference_count,reference_loss_mean,reference_loss_standard_deviation,applied_loss_scale,experiment_id,model_family,c_value,model_seed
+0,0,2211,0.5244275343602273,0.29573725896641156,0.29573725896641156,sst2_lr_0_3_seed42,Logistic Regression,0.3,42
+1,0,2789,0.3783024166177499,0.2526290470644226,0.2526290470644226,sst2_lr_0_3_seed42,Logistic Regression,0.3,42

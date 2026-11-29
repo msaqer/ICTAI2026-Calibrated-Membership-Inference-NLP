@@ -1,0 +1,13 @@
+experiment_id,c_value,attack_name,attack_display_name,bootstrap_iterations,bootstrap_seed,confidence_level,observed_auc,bootstrap_auc_mean,bootstrap_auc_standard_deviation,bootstrap_auc_lower,bootstrap_auc_upper,auc_ci_excludes_chance,auc_ci_above_chance,auc_ci_below_chance
+sst2_lr_0_1_seed42,0.1,class_conditional_loss,Class-conditional loss,1000,44,0.95,0.51064242,0.51062775516,0.005803405135289736,0.4989252225,0.5213560199999999,False,False,False
+sst2_lr_0_1_seed42,0.1,global_loss,Global loss,1000,42,0.95,0.50944574,0.50955900668,0.005832419399219483,0.4979753115,0.520524428,False,False,False
+sst2_lr_0_1_seed42,0.1,maximum_confidence,Maximum confidence,1000,43,0.95,0.49984478,0.49988835886,0.005725185264116537,0.4883594385,0.510824182,False,False,False
+sst2_lr_0_3_seed42,0.3,class_conditional_loss,Class-conditional loss,1000,144,0.95,0.51550154,0.51549946774,0.005770986300341323,0.5040465425,0.5264505614999999,True,True,False
+sst2_lr_0_3_seed42,0.3,global_loss,Global loss,1000,142,0.95,0.5145548600000001,0.51431986734,0.005795511367835459,0.5034917935000001,0.525140109,True,True,False
+sst2_lr_0_3_seed42,0.3,maximum_confidence,Maximum confidence,1000,143,0.95,0.50604706,0.50617002192,0.005956992721751413,0.494482573,0.5175881655,False,False,False
+sst2_lr_1_0_seed42,1.0,class_conditional_loss,Class-conditional loss,1000,244,0.95,0.52119874,0.5211969703,0.005427668289735338,0.5110324195,0.5318175725,True,True,False
+sst2_lr_1_0_seed42,1.0,global_loss,Global loss,1000,242,0.95,0.52000938,0.51999353746,0.0059588933033211415,0.508668052,0.531869185,True,True,False
+sst2_lr_1_0_seed42,1.0,maximum_confidence,Maximum confidence,1000,243,0.95,0.5122032599999999,0.5117818227,0.005800501639861293,0.500380153,0.5228978135,True,True,False
+sst2_lr_10_0_seed42,10.0,class_conditional_loss,Class-conditional loss,1000,344,0.95,0.53090342,0.53089701752,0.005852037274835344,0.5193929075,0.5428239284999999,True,True,False
+sst2_lr_10_0_seed42,10.0,global_loss,Global loss,1000,342,0.95,0.52739754,0.52731291772,0.005801600671161988,0.5155450355,0.5380965075,True,True,False
+sst2_lr_10_0_seed42,10.0,maximum_confidence,Maximum confidence,1000,343,0.95,0.5153621,0.51569587518,0.0055176117009589345,0.5046843510000001,0.526203943,True,True,False

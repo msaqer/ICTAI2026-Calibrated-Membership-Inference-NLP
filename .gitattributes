@@ -1,0 +1,5 @@
+# Keep the released data, results, and study scripts byte for byte (line endings
+# included), so that the SHA-256 recorded for them still match on every platform.
+data_splits/** -text
+results/** -text
+src/** -text

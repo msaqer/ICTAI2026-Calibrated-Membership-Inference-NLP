@@ -1,0 +1,19 @@
+# Script outputs (the released files live in data_splits/ and results/)
+outputs/
+.cache/
+
+# Model weights are archived on Zenodo, not in git
+*.safetensors
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local settings and secrets
+.env
+.idea/
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "attack_member_seed": 142,
+  "calibration_member_count": 5000,
+  "test_member_count": 5000,
+  "class_targets_per_member_pool": {
+    "0": 2211,
+    "1": 2789
+  },
+  "conflicting_groups_excluded": 5,
+  "member_selection_policy": "Complete consistent-label normalized-text groups were selected from target_train. Calibration and test member groups are disjoint.",
+  "attack_calibration_manifest": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_attack_calibration_manifest.csv",
+  "attack_test_manifest": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_attack_test_manifest.csv"
+}

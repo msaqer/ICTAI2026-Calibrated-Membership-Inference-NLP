@@ -1,0 +1,64 @@
+# Settings of the reported runs of "Calibrated Membership Inference Auditing of NLP
+# Text Classifiers" (IEEE ICTAI 2026). The scripts keep these values as constants,
+# exactly as they were run. scripts/verify_paper_numbers.py checks this file against
+# the configurations recorded in data_splits/ and results/.
+
+dataset:
+  name: glue
+  configuration: sst2
+  hub_repository: nyu-mll/glue
+  revision: bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c
+  official_train_records: 67349
+  official_validation_records: 872      # the untouched final utility test
+
+splits:                                 # scripts/make_sst2_splits.py
+  split_seed: 42
+  attack_member_seed: 142
+  model_validation_size: 5000
+  attack_calibration_nonmember_size: 5000
+  attack_test_nonmember_size: 5000
+  member_pool_size: 5000                # calibration and test member pools, from target training
+  class_counts_per_pool: {negative: 2211, positive: 2789}
+  grouping_key: text_sha256             # each normalized-text group stays in one partition
+
+tfidf:                                  # scripts/run_lr_sweep.py
+  lowercase: true
+  stop_words: english
+  ngram_range: [1, 2]
+  min_df: 2
+  max_features: 20000
+
+logistic_regression:
+  solver: liblinear
+  max_iter: 1000
+  random_state: 42
+  c_values: [0.1, 0.3, 1.0, 10.0]
+  bootstrap_iterations: 1000            # seeds per model and score are recorded in the results
+
+distilbert:                             # src/train_sst2_distilbert.py and the evaluation scripts
+  model_name: distilbert-base-uncased
+  model_revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+  epochs: [1, 2, 3]                     # one separate run per setting; the final-epoch model is kept
+  max_length: 128
+  padding: max_length
+  truncation: true
+  global_batch_size: 16
+  learning_rate: 2.0e-5                 # torch.optim.AdamW(fused=True)
+  weight_decay: 0.01
+  scheduler: linear
+  warmup_steps: 0
+  max_gradient_norm: 1.0
+  precision: fp16
+  seed: 42
+  gpus: [0, 1]                          # one process, torch.nn.DataParallel
+  bootstrap_iterations: 2000
+  bootstrap_seed: 42
+
+attacks:
+  primary: [global_loss, maximum_confidence, class_conditional_loss]
+  diagnostic: [negative_entropy]        # DistilBERT evaluation only; not reported in the paper
+  threshold_rule: maximum calibration advantage (TPR minus FPR); ties go to the lowest FPR, then the highest finite threshold
+  class_conditional_minimum_scale: 1.0e-8
+  fpr_targets: [0.01, 0.001]
+  top_risk_fractions: [0.01, 0.05]
+  confidence_level: 0.95

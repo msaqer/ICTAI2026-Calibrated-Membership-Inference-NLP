@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-07-22T01:41:46.628559+00:00",
+  "artifact_count": 5,
+  "bundle_sha256": "6d8bc1fa555e4bc6718817ac3d6066520879a43c96c298e8d4858dd300289fef",
+  "files": [
+    {
+      "relative_path": "evaluation_status.json",
+      "size_bytes": 1545,
+      "sha256": "f42b032bccd914c6996c6f4892a9b8b6203e27cd037529555279941e68f5230b"
+    },
+    {
+      "relative_path": "sst2_distilbert_attack_calibration_metrics_seed42.csv",
+      "size_bytes": 8442,
+      "sha256": "803d133af91c8d201f4d133dd2bc3923d3388580f169b54be46ba856d5c5449c"
+    },
+    {
+      "relative_path": "sst2_distilbert_attack_calibration_roc_points_seed42.csv",
+      "size_bytes": 6084626,
+      "sha256": "75a4c39ea9e33013e9f39d8ddb7e86d06da23c9e68e0d9725a5ceb3153d07091"
+    },
+    {
+      "relative_path": "sst2_distilbert_attack_protocol_freeze_seed42.json",
+      "size_bytes": 45341,
+      "sha256": "b142fb84a360b2d0b05b2d03c02b8832414dacb260e7d2ebefa3bf1c5798d8e6"
+    },
+    {
+      "relative_path": "sst2_distilbert_selected_attack_thresholds_seed42.csv",
+      "size_bytes": 11345,
+      "sha256": "b40209ea549cc1720fe52e85f7f74755306f3eb4f6084628b9f06b2e5996e4e0"
+    }
+  ]
+}

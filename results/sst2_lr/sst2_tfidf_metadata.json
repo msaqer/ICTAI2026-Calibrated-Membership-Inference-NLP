@@ -1,0 +1,53 @@
+{
+  "fitted_on_dataset_role": "target_train",
+  "fitted_record_count": 52349,
+  "vocabulary_size": 20000,
+  "feature_name_sha256": "91d3a08744fb4d2e9b58e2264404fdb431acae834fedd0967b534ee9f7e4d83d",
+  "vectorizer_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_lr\\model_artifacts\\sst2_tfidf_vectorizer.joblib",
+  "tfidf_settings": {
+    "lowercase": true,
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000
+  },
+  "matrix_shapes": {
+    "target_train": [
+      52349,
+      20000
+    ],
+    "model_validation": [
+      5000,
+      20000
+    ],
+    "final_utility_test": [
+      872,
+      20000
+    ],
+    "attack_calibration": [
+      10000,
+      20000
+    ],
+    "attack_test": [
+      10000,
+      20000
+    ]
+  },
+  "zero_vector_counts": {
+    "target_train": 1310,
+    "model_validation": 142,
+    "final_utility_test": 2,
+    "attack_calibration": 312,
+    "attack_test": 297
+  },
+  "split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+  "serialization_validation": "passed_with_numeric_tolerance",
+  "serialization_sample_size": 100,
+  "serialization_tolerance": 1e-12,
+  "maximum_absolute_serialization_difference": 1.1102230246251565e-16,
+  "stored_nonzero_serialization_differences": 191,
+  "vocabulary_validation": "passed"
+}

@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper listed under preferred-citation."
+type: software
+title: "Code and reproducibility artifacts for Calibrated Membership Inference Auditing of NLP Text Classifiers"
+abstract: >-
+  Code, corrected SST-2 splits, record-level model outputs, attack scores, and
+  checksums for the IEEE ICTAI 2026 paper "Calibrated Membership Inference
+  Auditing of NLP Text Classifiers". The study audits membership leakage in
+  TF-IDF with Logistic Regression and in DistilBERT classifiers on SST-2, using
+  partitions that are disjoint by record and by normalized text, class-matched
+  member and nonmember pools, and attack thresholds chosen on a separate
+  calibration set and applied unchanged to a held-out test set. A verification
+  script recomputes every number reported in the paper from the released files.
+  The SST-2 sentences are not redistributed; a script restores them from the
+  public dataset. The fine-tuned DistilBERT weights are archived in a separate
+  Zenodo record linked from the README. The code is under the MIT License; the
+  split records and result files are under CC BY 4.0 (see LICENSE-DATA).
+authors:
+  - family-names: Abusaqer
+    given-names: Muhammad
+    affiliation: Minot State University
+    orcid: "https://orcid.org/0009-0000-9705-0829"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/msaqer/ICTAI2026-Calibrated-Membership-Inference-NLP"
+keywords:
+  - membership inference attacks
+  - NLP privacy
+  - privacy auditing
+  - attack calibration
+  - low-FPR evaluation
+  - reproducibility
+  - text classification
+  - SST-2
+preferred-citation:
+  type: conference-paper
+  title: "Calibrated Membership Inference Auditing of NLP Text Classifiers"
+  authors:
+    - family-names: Abusaqer
+      given-names: Muhammad
+      affiliation: Minot State University
+      orcid: "https://orcid.org/0009-0000-9705-0829"
+  collection-title: "38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI)"
+  conference:
+    name: "38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI 2026)"
+    city: Boca Raton
+    region: FL
+    country: US
+    date-start: 2026-11-02
+    date-end: 2026-11-04
+  publisher:
+    name: IEEE
+  year: 2026
+  month: 11

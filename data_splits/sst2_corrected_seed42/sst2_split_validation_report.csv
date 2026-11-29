@@ -1,0 +1,40 @@
+check_id,description,passed,evidence
+P_SIZE_target_train,target_train has the expected number of rows.,True,actual=52349; expected=52349
+P_CLASS_target_train,target_train has the expected class distribution.,True,"actual={0: 23147, 1: 29202}; expected={0: 23147, 1: 29202}"
+P_GROUP_target_train,target_train has consistent stored group sizes.,True,unique_text_groups=52059
+P_SIZE_model_validation,model_validation has the expected number of rows.,True,actual=5000; expected=5000
+P_CLASS_model_validation,model_validation has the expected class distribution.,True,"actual={0: 2211, 1: 2789}; expected={0: 2211, 1: 2789}"
+P_GROUP_model_validation,model_validation has consistent stored group sizes.,True,unique_text_groups=4973
+P_SIZE_attack_calibration_nonmember,attack_calibration_nonmember has the expected number of rows.,True,actual=5000; expected=5000
+P_CLASS_attack_calibration_nonmember,attack_calibration_nonmember has the expected class distribution.,True,"actual={0: 2211, 1: 2789}; expected={0: 2211, 1: 2789}"
+P_GROUP_attack_calibration_nonmember,attack_calibration_nonmember has consistent stored group sizes.,True,unique_text_groups=4973
+P_SIZE_attack_test_nonmember,attack_test_nonmember has the expected number of rows.,True,actual=5000; expected=5000
+P_CLASS_attack_test_nonmember,attack_test_nonmember has the expected class distribution.,True,"actual={0: 2211, 1: 2789}; expected={0: 2211, 1: 2789}"
+P_GROUP_attack_test_nonmember,attack_test_nonmember has consistent stored group sizes.,True,unique_text_groups=4973
+P_SIZE_final_utility_test,final_utility_test has the expected number of rows.,True,actual=872; expected=872
+P_CLASS_final_utility_test,final_utility_test has the expected class distribution.,True,"actual={0: 428, 1: 444}; expected={0: 428, 1: 444}"
+P_GROUP_final_utility_test,final_utility_test has consistent stored group sizes.,True,unique_text_groups=872
+P_PRIMARY_RECORD_DISJOINT,Primary partitions are disjoint by record ID.,True,duplicate_record_ids=0
+P_PRIMARY_TEXT_DISJOINT,No normalized-text group crosses primary partitions.,True,cross_partition_text_hashes=0
+M_CALIBRATION_SUBSET,Calibration members are a subset of target_train.,True,calibration_members=5000
+M_TEST_SUBSET,Test members are a subset of target_train.,True,test_members=5000
+M_MEMBER_RECORD_DISJOINT,Calibration and test member records are disjoint.,True,record_overlap=0
+M_MEMBER_TEXT_DISJOINT,Calibration and test member text groups are disjoint.,True,text_hash_overlap=0
+M_CONFLICTING_EXCLUDED,Conflicting-label groups are excluded from both attack-member pools.,True,conflicting_hash_overlap=0
+M_MEMBER_GROUPS_IN_TARGET,Every selected member text group is contained in target_train.,True,selected_member_groups=9945
+A_CALIBRATION_SIZE,"calibration attack manifest contains 10,000 records.",True,row_count=10000
+A_CALIBRATION_IDENTITIES,calibration manifest contains exactly the expected member and nonmember records.,True,actual_unique_ids=10000; expected_unique_ids=10000
+A_CALIBRATION_MEMBERSHIP_BALANCE,"calibration manifest contains 5,000 members and 5,000 nonmembers.",True,"membership_counts={0: 5000, 1: 5000}"
+A_CALIBRATION_CLASS_MATCH,calibration members and nonmembers are exactly class-matched.,True,"nonmembers={0: 2211, 1: 2789}; members={0: 2211, 1: 2789}"
+A_CALIBRATION_STAGE,calibration manifest has the correct attack-stage designation.,True,attack_stage_values={'calibration'}
+A_CALIBRATION_ROLES,calibration attack roles agree with membership labels.,True,member_roles_valid=True; nonmember_roles_valid=True
+A_CALIBRATION_TEXT_DISJOINT,calibration member and nonmember normalized texts are disjoint.,True,member_nonmember_text_overlap=0
+A_TEST_SIZE,"test attack manifest contains 10,000 records.",True,row_count=10000
+A_TEST_IDENTITIES,test manifest contains exactly the expected member and nonmember records.,True,actual_unique_ids=10000; expected_unique_ids=10000
+A_TEST_MEMBERSHIP_BALANCE,"test manifest contains 5,000 members and 5,000 nonmembers.",True,"membership_counts={0: 5000, 1: 5000}"
+A_TEST_CLASS_MATCH,test members and nonmembers are exactly class-matched.,True,"nonmembers={0: 2211, 1: 2789}; members={0: 2211, 1: 2789}"
+A_TEST_STAGE,test manifest has the correct attack-stage designation.,True,attack_stage_values={'test'}
+A_TEST_ROLES,test attack roles agree with membership labels.,True,member_roles_valid=True; nonmember_roles_valid=True
+A_TEST_TEXT_DISJOINT,test member and nonmember normalized texts are disjoint.,True,member_nonmember_text_overlap=0
+A_STAGE_RECORD_DISJOINT,Calibration and test attack manifests are disjoint by record ID.,True,record_overlap=0
+A_STAGE_TEXT_DISJOINT,Calibration and test attack manifests are disjoint by normalized-text group.,True,text_hash_overlap=0

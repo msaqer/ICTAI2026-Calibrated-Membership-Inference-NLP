@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-07-19T16:39:37.450192+00:00",
+  "artifact_count": 10,
+  "bundle_sha256": "3890f15e9aecd49d3c04ceb7b5eb1a16b62110911a2b54ebe12f42aee1adc67f",
+  "files": [
+    {
+      "relative_path": "checkpoints\\epoch_1.pt",
+      "size_bytes": 803609524,
+      "sha256": "3bec02485341a3f4d34149867226e6f39a480c8c85e34b1e474ac0b1e3866fca"
+    },
+    {
+      "relative_path": "checkpoints\\epoch_2.pt",
+      "size_bytes": 803609524,
+      "sha256": "2116c72c57af1f93eea9de69e88437a3eb48f6f354a5a9036530d1852d008b89"
+    },
+    {
+      "relative_path": "final_model\\config.json",
+      "size_bytes": 746,
+      "sha256": "f419f61725bdd50fa35a6ad3d589b7e3973577d8d37405703d72bdceb4be84e8"
+    },
+    {
+      "relative_path": "final_model\\model.safetensors",
+      "size_bytes": 267832560,
+      "sha256": "48021d8fe32cdcf01e365e6152e3d8c0bdaa5e742704c2c472d11f528f3c34b8"
+    },
+    {
+      "relative_path": "final_model\\tokenizer.json",
+      "size_bytes": 711661,
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+    },
+    {
+      "relative_path": "final_model\\tokenizer_config.json",
+      "size_bytes": 336,
+      "sha256": "c5e19a8504461b09408a8d30aa9411ea95ddd07c18dec628a79cac6b5722739d"
+    },
+    {
+      "relative_path": "model_validation_record_outputs.csv",
+      "size_bytes": 747958,
+      "sha256": "d4b22c583d762cb118e03665084f20abd0eedb4f36a071d58ff40a623e064997"
+    },
+    {
+      "relative_path": "run.log",
+      "size_bytes": 1521,
+      "sha256": "531507cd3b9c259b313dd83c8a7fee5abcfab4221bcfc6bbeba3c2fa99670373"
+    },
+    {
+      "relative_path": "run_status.json",
+      "size_bytes": 7749,
+      "sha256": "8dcdf73fe39c08439a8b0b3228730e34da0cec1240a7566030648f8ac23e4fab"
+    },
+    {
+      "relative_path": "training_history.json",
+      "size_bytes": 2335,
+      "sha256": "036610f0360efaac8164b162d3fba2cfdadcd1ac967e3c8ff1f070bc204c0421"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-09-26T02:30:36.665146+00:00",
+  "artifact_count": 4,
+  "bundle_sha256": "b666f48af828a9fb2d9ca64a78e1e9753b42863a27410c1b98015419904125e5",
+  "files": [
+    {
+      "relative_path": "reviewer1_threshold_selection_comparison_all_primary.csv",
+      "size_bytes": 8912,
+      "sha256": "8cf55259fe844e24349a132d2a72d081f0a184f35a46506f4e6a75a7cd691b1e"
+    },
+    {
+      "relative_path": "reviewer1_threshold_selection_comparison_global_loss.csv",
+      "size_bytes": 3242,
+      "sha256": "01ea72558fd1195d71f1a6d3be0cc204c37b3e774a12117aa6016544bf574aa9"
+    },
+    {
+      "relative_path": "reviewer1_threshold_selection_provenance.json",
+      "size_bytes": 5616,
+      "sha256": "65d2035cd5e164864544b8eae6b5343726d93ff0a40bc967948a2e0a9300ddc6"
+    },
+    {
+      "relative_path": "reviewer1_threshold_selection_validation.csv",
+      "size_bytes": 1273,
+      "sha256": "f78b59423b106a2261e2f0e07cc311a78e401a3c7b7c7405632588918fa84aaa"
+    }
+  ]
+}

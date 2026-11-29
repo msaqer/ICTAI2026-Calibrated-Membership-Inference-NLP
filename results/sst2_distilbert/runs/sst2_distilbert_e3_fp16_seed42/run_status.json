@@ -1,0 +1,205 @@
+{
+  "status": "passed",
+  "mode": "train",
+  "run_id": "sst2_distilbert_e3_fp16_seed42",
+  "created_utc": "2026-07-19T16:39:43.088616+00:00",
+  "precision": "fp16",
+  "epochs": 3,
+  "configuration": {
+    "model_name": "distilbert-base-uncased",
+    "model_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "num_labels": 2,
+    "max_length": 128,
+    "global_train_batch_size": 16,
+    "global_eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "warmup_steps": 0,
+    "gradient_accumulation_steps": 1,
+    "max_gradient_norm": 1.0,
+    "amp_max_retries_per_batch": 8,
+    "amp_min_grad_scale": 1.0,
+    "seed": 42,
+    "num_workers": 0,
+    "tokenizer_padding": "max_length",
+    "tokenizer_truncation": true,
+    "optimizer_name": "torch.optim.AdamW(fused=True)",
+    "scheduler_name": "linear",
+    "training_strategy": "Single-process two-GPU torch.nn.DataParallel",
+    "selected_gpu_ids": [
+      0,
+      1
+    ],
+    "output_device": "cuda:0",
+    "train_model_selection_policy": "final_epoch_model"
+  },
+  "provenance": {
+    "split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+    "lr_bundle_sha256": "0222bbc9f63bffb71000283a243dfd037ff39505ffdf829cc53a96dde1e6fca9",
+    "split_metadata_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_split_checksum_metadata.json",
+    "lr_metadata_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_lr\\sst2_lr_checksum_metadata.json",
+    "active_environment_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\sst2_distilbert_environment.json",
+    "active_environment_created_utc": "2026-07-19T15:44:13.136977+00:00",
+    "recorded_dataparallel_smoke_test": {
+      "script": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\test_two_gpu_dataparallel.py",
+      "report": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\two_gpu_dataparallel_smoke_test.json",
+      "log": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\logs\\two_gpu_dataparallel_smoke_test.log",
+      "status": "passed",
+      "precision": "fp32",
+      "device_markers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checks": {
+        "two_cuda_devices_available": true,
+        "gpu_zero_executed_forward": true,
+        "gpu_one_executed_forward": true,
+        "both_gpus_received_samples": true,
+        "forward_output_shape_correct": true,
+        "backward_produced_gradients": true,
+        "parallel_gradient_matches_full_batch_reference": true,
+        "optimizer_updated_parameters": true
+      }
+    }
+  },
+  "environment": {
+    "created_utc": "2026-07-19T16:39:43.088650+00:00",
+    "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\ML\\MembershipAttack_CARS2026\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.12.1+cu132",
+    "torch_cuda_runtime": "13.2",
+    "transformers": "5.3.0",
+    "datasets": "4.8.4",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "scikit_learn": "1.8.0",
+    "cuda": {
+      "cuda_available": true,
+      "cuda_runtime": "13.2",
+      "cuda_visible_devices": "0,1",
+      "cuda_device_count": 2,
+      "devices": [
+        {
+          "logical_device_index": 0,
+          "device_name": "NVIDIA RTX A2000 12GB",
+          "total_memory_bytes": 12878086144,
+          "total_memory_gb": 11.99365234375,
+          "compute_capability": "8.6",
+          "multiprocessor_count": 26
+        },
+        {
+          "logical_device_index": 1,
+          "device_name": "NVIDIA RTX A2000 12GB",
+          "total_memory_bytes": 12878086144,
+          "total_memory_gb": 11.99365234375,
+          "compute_capability": "8.6",
+          "multiprocessor_count": 26
+        }
+      ]
+    },
+    "cublas_workspace_config": ":4096:8",
+    "python_hash_seed_environment": "42",
+    "tokenizers_parallelism": "false"
+  },
+  "completed_utc": "2026-07-19T17:08:06.075865+00:00",
+  "elapsed_seconds": 1702.9764837000002,
+  "model": {
+    "model_name": "distilbert-base-uncased",
+    "requested_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "resolved_commit_hash": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "model_class": "DistilBertForSequenceClassification",
+    "tokenizer_class": "BertTokenizer",
+    "fast_tokenizer": true,
+    "num_parameters": 66955010,
+    "num_trainable_parameters": 66955010,
+    "config": {
+      "vocab_size": 30522,
+      "max_position_embeddings": 512,
+      "sinusoidal_pos_embds": false,
+      "n_layers": 6,
+      "n_heads": 12,
+      "dim": 768,
+      "hidden_dim": 3072,
+      "dropout": 0.1,
+      "attention_dropout": 0.1,
+      "activation": "gelu",
+      "initializer_range": 0.02,
+      "qa_dropout": 0.1,
+      "seq_classif_dropout": 0.2,
+      "pad_token_id": 0,
+      "eos_token_id": null,
+      "bos_token_id": null,
+      "tie_word_embeddings": true,
+      "return_dict": true,
+      "output_hidden_states": false,
+      "dtype": "float32",
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "architectures": [
+        "DistilBertForMaskedLM"
+      ],
+      "id2label": {
+        "0": "negative",
+        "1": "positive"
+      },
+      "label2id": {
+        "negative": 0,
+        "positive": 1
+      },
+      "problem_type": null,
+      "_name_or_path": "distilbert-base-uncased",
+      "transformers_version": "5.3.0",
+      "model_type": "distilbert",
+      "tie_weights_": true,
+      "output_attentions": false
+    }
+  },
+  "data": {
+    "target_train_records": 52349,
+    "model_validation_records": 5000,
+    "target_train_csv": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_target_train.csv",
+    "model_validation_csv": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_model_validation.csv",
+    "final_utility_test_accessed": false,
+    "attack_calibration_manifest_accessed": false,
+    "attack_test_manifest_accessed": false
+  },
+  "training": {
+    "epochs_completed": 3,
+    "global_step": 9816,
+    "all_training_device_markers": [
+      0,
+      1
+    ],
+    "history_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\runs\\sst2_distilbert_e3_fp16_seed42\\training_history.json",
+    "checkpoint_directory": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\runs\\sst2_distilbert_e3_fp16_seed42\\checkpoints",
+    "validation_outputs_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\runs\\sst2_distilbert_e3_fp16_seed42\\model_validation_record_outputs.csv",
+    "final_model_directory": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\runs\\sst2_distilbert_e3_fp16_seed42\\final_model",
+    "final_model_files": [
+      "final_model\\config.json",
+      "final_model\\model.safetensors",
+      "final_model\\tokenizer.json",
+      "final_model\\tokenizer_config.json"
+    ],
+    "final_model_selection_policy": "final_epoch_model"
+  },
+  "checks": {
+    "both_gpus_used_by_real_model": true,
+    "final_epoch_model_saved": true,
+    "validation_outputs_saved": true,
+    "history_saved": true,
+    "protected_final_utility_test_not_loaded": true,
+    "protected_attack_manifests_not_loaded": true
+  }
+}

@@ -1,0 +1,11 @@
+[2026-07-19T16:20:32.028384+00:00] Loaded target_train=52349 and model_validation=5000 records.
+[2026-07-19T16:20:32.710425+00:00] Loaded DistilBertForSequenceClassification from distilbert-base-uncased; resolved commit=12040accade4e8a0f71eabdb258fecc2e7e948be.
+[2026-07-19T16:20:39.467211+00:00] Tokenization completed with fixed length 128.
+[2026-07-19T16:20:50.332235+00:00] FP16 gradient overflow at epoch 1, batch 59; retry=1/8, grad_scale=65536.0->32768.0.
+[2026-07-19T16:20:52.829698+00:00] FP16 gradient overflow at epoch 1, batch 73; retry=1/8, grad_scale=32768.0->16384.0.
+[2026-07-19T16:26:29.019630+00:00] FP16 gradient overflow at epoch 1, batch 2085; retry=1/8, grad_scale=32768.0->16384.0.
+[2026-07-19T16:26:55.160892+00:00] FP16 gradient overflow at epoch 1, batch 2237; retry=1/8, grad_scale=16384.0->8192.0.
+[2026-07-19T16:30:07.795711+00:00] Epoch 1/2: train_loss=0.242042, validation_loss=0.177667, validation_accuracy=0.940800, validation_macro_f1=0.940216, amp_retries=4, minimum_successful_grad_scale=8192.0, training_markers={'0': 26175, '1': 26174}.
+[2026-07-19T16:33:55.469522+00:00] FP16 gradient overflow at epoch 2, batch 1352; retry=1/8, grad_scale=16384.0->8192.0.
+[2026-07-19T16:39:35.773612+00:00] Epoch 2/2: train_loss=0.126029, validation_loss=0.214286, validation_accuracy=0.945000, validation_macro_f1=0.944324, amp_retries=1, minimum_successful_grad_scale=8192.0, training_markers={'0': 26175, '1': 26174}.
+[2026-07-19T16:39:35.990741+00:00] Run completed. status=PASSED.

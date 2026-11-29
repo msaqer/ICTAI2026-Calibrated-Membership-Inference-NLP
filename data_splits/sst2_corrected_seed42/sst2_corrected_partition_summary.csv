@@ -1,0 +1,6 @@
+partition,row_count,negative_count,positive_count,positive_rate,unique_text_group_count,duplicate_group_count,rows_in_duplicate_groups,maximum_group_size,conflicting_label_group_count,minimum_nonzero_fpr
+target_train,52349,23147,29202,0.557833005406025,52059,290,580,2,5,
+model_validation,5000,2211,2789,0.5578,4973,27,54,2,0,
+attack_calibration_nonmember,5000,2211,2789,0.5578,4973,27,54,2,0,0.0002
+attack_test_nonmember,5000,2211,2789,0.5578,4973,27,54,2,0,0.0002
+final_utility_test,872,428,444,0.5091743119266054,872,0,0,1,0,

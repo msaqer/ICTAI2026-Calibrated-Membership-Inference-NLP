@@ -1,0 +1,47 @@
+{
+  "experiment_name": "CARS2026_SST2_Logistic_Regression_Sweep",
+  "created_utc": "2026-07-14T15:45:26.739048+00:00",
+  "dataset": "GLUE/SST-2",
+  "split_seed": 42,
+  "split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+  "model_seed": 42,
+  "c_values": [
+    0.1,
+    0.3,
+    1.0,
+    10.0
+  ],
+  "tfidf_settings": {
+    "lowercase": true,
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000
+  },
+  "logistic_regression_settings": {
+    "solver": "liblinear",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "attack_score_names": [
+    "global_loss",
+    "maximum_confidence",
+    "class_conditional_loss"
+  ],
+  "fpr_targets": [
+    0.01,
+    0.001
+  ],
+  "top_risk_fractions": [
+    0.01,
+    0.05
+  ],
+  "bootstrap_iterations": 1000,
+  "python_version": "3.13.9",
+  "numpy_version": "2.4.3",
+  "pandas_version": "3.0.1",
+  "scikit_learn_version": "1.8.0"
+}

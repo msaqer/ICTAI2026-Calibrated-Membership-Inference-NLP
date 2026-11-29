@@ -1,0 +1,32 @@
+check_id,description,passed,evidence
+T_UTILITY_ROWS,Utility summary contains one row for every C value.,True,"rows=4; C_values=[0.1, 0.3, 1.0, 10.0]"
+T_PRIVACY_ROWS,Privacy table contains twelve model-attack combinations.,True,rows=12
+T_BOOTSTRAP_ROWS,Bootstrap table contains twelve rows.,True,rows=12
+T_THRESHOLD_ROWS,Threshold-transfer table contains twelve rows.,True,rows=12
+T_SCORE_SUMMARY_ROWS,Score-generation summary contains sixteen rows.,True,rows=16
+T_REFERENCE_ROWS,Class-reference table contains eight rows.,True,rows=8
+T_TRADEOFF_ROWS,Long-form trade-off table contains twelve rows.,True,rows=12
+T_SUMMARY_ROWS,Configuration summary contains four rows.,True,rows=4
+T_STRONGEST_ROWS,Strongest-attack summary contains four rows.,True,rows=4
+T_ROC_NONEMPTY,Held-out ROC-point table is nonempty.,True,rows=103856
+M_ALL_CONVERGED,All four models converged without warnings.,True,converged_count=4
+N_UTILITY_FINITE,All critical utility metrics are finite.,True,"columns=['validation_accuracy', 'validation_macro_f1', 'final_test_accuracy', 'final_test_macro_f1', 'train_validation_accuracy_gap', 'validation_train_loss_gap']"
+N_PRIVACY_FINITE,All critical privacy metrics are finite.,True,"columns=['calibration_auc', 'test_auc', 'bootstrap_auc_lower', 'bootstrap_auc_upper', 'test_advantage_at_calibrated_threshold', 'test_tpr_at_1pct_fpr', 'test_tpr_at_0_1pct_fpr']"
+M_RELOAD_C_0_1,Serialized model for C=0.1 reproduces saved validation utility.,True,accuracy=0.819800000000; macro_f1=0.811032441976
+M_RELOAD_C_0_3,Serialized model for C=0.3 reproduces saved validation utility.,True,accuracy=0.854200000000; macro_f1=0.850476745360
+M_RELOAD_C_1_0,Serialized model for C=1 reproduces saved validation utility.,True,accuracy=0.870800000000; macro_f1=0.868217054264
+M_RELOAD_C_10_0,Serialized model for C=10 reproduces saved validation utility.,True,accuracy=0.884400000000; macro_f1=0.882425194759
+S_CALIBRATION_0_1,Calibration score file for C=0.1 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_TEST_0_1,Test score file for C=0.1 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_REFERENCE_0_1,Class reference for C=0.1 has the expected classes and counts.,True,"reference_counts={0: 2211, 1: 2789}"
+S_CALIBRATION_0_3,Calibration score file for C=0.3 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_TEST_0_3,Test score file for C=0.3 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_REFERENCE_0_3,Class reference for C=0.3 has the expected classes and counts.,True,"reference_counts={0: 2211, 1: 2789}"
+S_CALIBRATION_1_0,Calibration score file for C=1 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_TEST_1_0,Test score file for C=1 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_REFERENCE_1_0,Class reference for C=1 has the expected classes and counts.,True,"reference_counts={0: 2211, 1: 2789}"
+S_CALIBRATION_10_0,Calibration score file for C=10 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_TEST_10_0,Test score file for C=10 has correct structure.,True,"rows=10000; membership_counts={0: 5000, 1: 5000}"
+S_REFERENCE_10_0,Class reference for C=10 has the expected classes and counts.,True,"reference_counts={0: 2211, 1: 2789}"
+P_STRONGEST_MATCH,Strongest-attack summary agrees with the complete privacy table.,True,C=0.1: class_conditional_loss AUC=0.510642; C=0.3: class_conditional_loss AUC=0.515502; C=1: class_conditional_loss AUC=0.521199; C=10: class_conditional_loss AUC=0.530903
+F_FIGURES,All three experiment figures exist and are nonempty.,True,figure_count=3

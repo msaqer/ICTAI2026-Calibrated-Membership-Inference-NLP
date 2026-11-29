@@ -1,0 +1,9 @@
+# Enough for scripts/verify_paper_numbers.py and scripts/restore_sst2_text.py
+# (Python 3.11 or later; the study used 3.13.9). Versions as in requirements.txt.
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+pyarrow==23.0.1
+PyYAML==6.0.3

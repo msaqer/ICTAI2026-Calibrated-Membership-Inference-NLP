@@ -1,0 +1,172 @@
+{
+  "status": "passed",
+  "created_utc": "2026-07-21T01:51:44.312187+00:00",
+  "evaluation": "sst2_distilbert_attack_calibration_score_generation",
+  "frozen_plan_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\model_validation_comparison\\sst2_distilbert_frozen_evaluation_plan_seed42.json",
+  "frozen_plan_sha256": "a377424e32d46b4e5ede8f376656f20ed1e62917a8242b1bad4b9e41cd80f5f0",
+  "step5_manifest_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\model_validation_comparison\\sst2_distilbert_step5_manifest.json",
+  "step5_bundle_sha256": "6457763e34bb3035070f0c80a2f3b024f7dce2b08fc47227afa13492ac111f10",
+  "step6_manifest_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\final_utility_seed42\\artifact_manifest.json",
+  "step6_bundle_sha256": "fc0f67814b045bd8ee2d1d1772043df0032eef93f3d0e38dbd194f698c6cb04d",
+  "attack_calibration_manifest": {
+    "path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_attack_calibration_manifest.csv",
+    "sha256": "e6e0f33694a5288e0e8f32091cfa23a452c707404d99ff4ec27d05e18c10e26c",
+    "record_count": 10000,
+    "record_ids_unique": true,
+    "membership_counts": {
+      "0": 5000,
+      "1": 5000
+    },
+    "class_counts_by_membership": {
+      "0": {
+        "0": 2211,
+        "1": 2789
+      },
+      "1": {
+        "0": 2211,
+        "1": 2789
+      }
+    }
+  },
+  "fixed_evaluation_configuration": {
+    "precision": "fp16",
+    "global_eval_batch_size": 16,
+    "maximum_sequence_length": 128,
+    "training_strategy": "Single-process two-GPU torch.nn.DataParallel",
+    "selected_gpu_ids": [
+      0,
+      1
+    ],
+    "seed": 42
+  },
+  "score_definitions": {
+    "higher_score_is_more_member_like": true,
+    "global_loss": "score_loss = -per_example_loss",
+    "maximum_confidence": "score_max_confidence = max predicted class probability",
+    "class_conditional_loss": "standardized loss relative to calibration nonmembers from the same true class",
+    "class_conditional_reference_membership_label": 0
+  },
+  "threshold_policy": {
+    "thresholds_selected_in_step7": false,
+    "attack_metrics_computed_in_step7": false,
+    "attack_test_records_used": false,
+    "future_thresholds_must_be_selected_on_calibration_only": true,
+    "future_thresholds_must_transfer_unchanged_to_attack_test": true
+  },
+  "cuda": {
+    "cuda_available": true,
+    "cuda_runtime": "13.2",
+    "cuda_visible_devices": "0,1",
+    "device_count": 2,
+    "devices": [
+      {
+        "logical_device_index": 0,
+        "name": "NVIDIA RTX A2000 12GB",
+        "total_memory_bytes": 12878086144
+      },
+      {
+        "logical_device_index": 1,
+        "name": "NVIDIA RTX A2000 12GB",
+        "total_memory_bytes": 12878086144
+      }
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "sst2_distilbert_e1_fp16_seed42",
+      "epochs": 1,
+      "record_count": 10000,
+      "member_count": 5000,
+      "nonmember_count": 5000,
+      "calibration_accuracy": 0.9498,
+      "calibration_macro_f1": 0.949238217320616,
+      "overall_mean_loss": 0.15304453096187376,
+      "member_mean_loss": 0.12229913613513124,
+      "nonmember_mean_loss": 0.18378992578861625,
+      "nonmember_minus_member_mean_loss": 0.061490789653485006,
+      "device_marker_counts": {
+        "0": 5000,
+        "1": 5000
+      },
+      "both_gpus_used": true,
+      "elapsed_seconds": 42.723259199992754,
+      "source_run_bundle_sha256": "85f7f207a14acdc4b09266f5aa43420780d4a7f5ed7f416407aebf293d0c79fb",
+      "final_model_sha256": "925a785a455df6a6d16129bf55b3200c94d007b8ad9c9dc23a8f9bd056a8a37f",
+      "score_output_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e1_fp16_seed42_attack_calibration_scores.csv",
+      "class_reference_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e1_fp16_seed42_class_conditional_reference.csv"
+    },
+    {
+      "run_id": "sst2_distilbert_e2_fp16_seed42",
+      "epochs": 2,
+      "record_count": 10000,
+      "member_count": 5000,
+      "nonmember_count": 5000,
+      "calibration_accuracy": 0.9657,
+      "calibration_macro_f1": 0.9652459561415517,
+      "overall_mean_loss": 0.12608359595039592,
+      "member_mean_loss": 0.06783785318732653,
+      "nonmember_mean_loss": 0.18432933871346532,
+      "nonmember_minus_member_mean_loss": 0.11649148552613879,
+      "device_marker_counts": {
+        "0": 5000,
+        "1": 5000
+      },
+      "both_gpus_used": true,
+      "elapsed_seconds": 40.45073820000107,
+      "source_run_bundle_sha256": "3890f15e9aecd49d3c04ceb7b5eb1a16b62110911a2b54ebe12f42aee1adc67f",
+      "final_model_sha256": "48021d8fe32cdcf01e365e6152e3d8c0bdaa5e742704c2c472d11f528f3c34b8",
+      "score_output_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e2_fp16_seed42_attack_calibration_scores.csv",
+      "class_reference_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e2_fp16_seed42_class_conditional_reference.csv"
+    },
+    {
+      "run_id": "sst2_distilbert_e3_fp16_seed42",
+      "epochs": 3,
+      "record_count": 10000,
+      "member_count": 5000,
+      "nonmember_count": 5000,
+      "calibration_accuracy": 0.9699,
+      "calibration_macro_f1": 0.969508585060477,
+      "overall_mean_loss": 0.1278628608971312,
+      "member_mean_loss": 0.04093170834210729,
+      "nonmember_mean_loss": 0.2147940134521551,
+      "nonmember_minus_member_mean_loss": 0.1738623051100478,
+      "device_marker_counts": {
+        "0": 5000,
+        "1": 5000
+      },
+      "both_gpus_used": true,
+      "elapsed_seconds": 40.195156400004635,
+      "source_run_bundle_sha256": "9bf8fa2806d9ad6c87625951c1d2e34aa68ad4ace7b6f148e00b6417ca841312",
+      "final_model_sha256": "c428c8ea38dfc08d9fb7e88ac0dbda9ceba019ff9185b4b577d54ec03fbbe1cb",
+      "score_output_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e3_fp16_seed42_attack_calibration_scores.csv",
+      "class_reference_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e3_fp16_seed42_class_conditional_reference.csv"
+    }
+  ],
+  "score_output_paths": {
+    "sst2_distilbert_e1_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e1_fp16_seed42_attack_calibration_scores.csv",
+    "sst2_distilbert_e2_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e2_fp16_seed42_attack_calibration_scores.csv",
+    "sst2_distilbert_e3_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e3_fp16_seed42_attack_calibration_scores.csv"
+  },
+  "class_reference_output_paths": {
+    "sst2_distilbert_e1_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e1_fp16_seed42_class_conditional_reference.csv",
+    "sst2_distilbert_e2_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e2_fp16_seed42_class_conditional_reference.csv",
+    "sst2_distilbert_e3_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_e3_fp16_seed42_class_conditional_reference.csv"
+  },
+  "summary_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_attack_calibration_summary_seed42.csv",
+  "combined_reference_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_class_conditional_references_seed42.csv",
+  "attack_scores_module": {
+    "path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\attack_scores.py",
+    "sha256": "80ac5f551b828a9c950724fb6d1c66261d25c6dc41dedf484c270021d232c854"
+  },
+  "protected_data_access_in_step7": {
+    "final_utility_test_accessed": false,
+    "attack_calibration_manifest_accessed": true,
+    "attack_test_manifest_accessed": false
+  },
+  "post_step7_rule": {
+    "model_configurations_are_frozen": true,
+    "configuration_changes_prohibited": true,
+    "attack_test_remains_untouched": true,
+    "final_privacy_utility_selection_deferred": true
+  }
+}

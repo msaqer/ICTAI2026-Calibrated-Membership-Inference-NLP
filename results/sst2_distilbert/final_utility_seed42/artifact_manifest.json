@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-07-20T03:38:20.757235+00:00",
+  "artifact_count": 6,
+  "bundle_sha256": "fc0f67814b045bd8ee2d1d1772043df0032eef93f3d0e38dbd194f698c6cb04d",
+  "files": [
+    {
+      "relative_path": "evaluation_status.json",
+      "size_bytes": 1296,
+      "sha256": "8d88e874176013bb71cbb90c24a3025504bbb3cc4b13f5153acd28af43563703"
+    },
+    {
+      "relative_path": "sst2_distilbert_e1_fp16_seed42_final_utility_record_outputs.csv",
+      "size_bytes": 162579,
+      "sha256": "da6573434c8f21956583861f64f88f0c8b2378ae5f7b63e7fdde5dca5a890d61"
+    },
+    {
+      "relative_path": "sst2_distilbert_e2_fp16_seed42_final_utility_record_outputs.csv",
+      "size_bytes": 163420,
+      "sha256": "af23225a373e4a72b877dfdaa76fc518cc53e103a35f04f0f278a02927ccf9ba"
+    },
+    {
+      "relative_path": "sst2_distilbert_e3_fp16_seed42_final_utility_record_outputs.csv",
+      "size_bytes": 164021,
+      "sha256": "f6c9e97e739b6ee9a3f9e036aa184938315c346c1d25d193af2f1123823f40c3"
+    },
+    {
+      "relative_path": "sst2_distilbert_final_utility_evaluation_record.json",
+      "size_bytes": 5688,
+      "sha256": "fd36f8890847278e78a3d0995ee304d098ad62250fd56266b486a46621d4610b"
+    },
+    {
+      "relative_path": "sst2_distilbert_final_utility_summary_seed42.csv",
+      "size_bytes": 1544,
+      "sha256": "59951fe7a127f819c3a6954878bb20d30ac9e93ac477d2c2a3be15eda3c0d2e9"
+    }
+  ]
+}

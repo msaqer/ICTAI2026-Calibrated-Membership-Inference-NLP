@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "created_utc": "2026-09-26T01:35:50.348247+00:00",
+  "evaluation": "sst2_distilbert_held_out_attack_test",
+  "script_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\evaluate_sst2_distilbert_attack_test.py",
+  "script_sha256": "ba51230aa3df63ff5ac1821f5290536cde10aa16c781bd2d5d185e2099ce5d82",
+  "split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+  "attack_test_manifest_sha256": "4607136fc878690c2f192b4da32d92f5d62bd6468849ad8f03c8cfe200eac166",
+  "step7_bundle_sha256": "a611d5a9927a795d087d7f0c000f286a604c3538baa699c8dc5990f8e582e8e4",
+  "step8_bundle_sha256": "6d8bc1fa555e4bc6718817ac3d6066520879a43c96c298e8d4858dd300289fef",
+  "attack_test_manifest_accessed": true,
+  "attack_test_records_accessed": true,
+  "operating_thresholds_selected_on_attack_test": false,
+  "all_operating_thresholds_source": "frozen_step8_calibration_only",
+  "completed_utc": "2026-09-26T01:38:40.227841+00:00",
+  "all_36_operating_thresholds_transferred_unchanged": true,
+  "score_metric_rows": 12,
+  "transferred_threshold_rows": 36,
+  "primary_summary_rows": 9,
+  "checks": {
+    "all_three_frozen_models_evaluated": true,
+    "all_score_files_have_10000_records": true,
+    "all_thresholds_from_step8_only": true,
+    "all_thresholds_transferred_exactly": true,
+    "class_conditional_references_from_step7_only": true,
+    "attack_scores_module_frozen": true,
+    "attack_metrics_module_frozen": true,
+    "no_retraining": true,
+    "configurations_remain_frozen": true
+  }
+}

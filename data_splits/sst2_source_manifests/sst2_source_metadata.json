@@ -1,0 +1,21 @@
+{
+  "dataset_name": "glue",
+  "dataset_configuration": "sst2",
+  "split_seed": 42,
+  "attack_member_seed": 142,
+  "model_validation_size": 5000,
+  "attack_calibration_nonmember_size": 5000,
+  "attack_test_nonmember_size": 5000,
+  "expected_official_train_size": 67349,
+  "expected_official_validation_size": 872,
+  "expected_target_train_size": 52349,
+  "created_utc": "2026-07-14T04:34:37.704587+00:00",
+  "python_version": "3.13.9",
+  "datasets_version": "4.8.4",
+  "numpy_version": "2.4.3",
+  "pandas_version": "3.0.1",
+  "train_fingerprint": "a138fc8c2766e9a5",
+  "validation_fingerprint": "8d45d63f787290f0",
+  "cross_split_unique_text_overlap_count": 0,
+  "cross_split_record_pair_count": 0
+}

@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "created_utc": "2026-09-26T02:30:36.662040+00:00",
+  "purpose": "Reviewer 1 old-versus-corrected threshold-selection comparison",
+  "comparison_design": {
+    "data": "Same corrected held-out attack-test records for both procedures",
+    "models": "Same frozen Logistic Regression and DistilBERT models",
+    "scores": "Same previously saved attack-test score vectors",
+    "corrected_threshold_policy": "Select maximum-advantage threshold on attack calibration and transfer unchanged to attack test",
+    "old_threshold_policy": "Use sklearn roc_curve on attack test, select first numpy.argmax(TPR-FPR), and evaluate on those same records",
+    "roc_auc_policy": "Threshold-free and therefore identical between procedures"
+  },
+  "input_bundles": {
+    "logistic_regression": "0222bbc9f63bffb71000283a243dfd037ff39505ffdf829cc53a96dde1e6fca9",
+    "distilbert_heldout": "f6d8447ab4d7bdf1efc8b7780beb69feafbe4e85cb43849ef79161aa307a408d"
+  },
+  "row_counts": {
+    "all_primary_comparisons": 21,
+    "global_loss_comparisons": 7
+  },
+  "validation": {
+    "all_primary_comparison_rows_is_21": true,
+    "global_loss_comparison_rows_is_7": true,
+    "all_test_record_counts_are_10000": true,
+    "all_auc_values_are_finite": true,
+    "roc_auc_is_threshold_invariant": true,
+    "old_test_selected_advantage_not_below_corrected": true,
+    "old_and_corrected_accuracy_advantage_identity_holds": true,
+    "all_old_thresholds_are_from_attack_test": true,
+    "all_corrected_thresholds_are_from_attack_calibration": true,
+    "no_models_or_scores_recomputed": true,
+    "all_protected_input_hashes_unchanged": true
+  },
+  "protected_input_hashes_before": {
+    "lr::sst2_lr_attack_threshold_transfer.csv": "59151506110abf6e3f98b3b5d6e98372a575d556a58b106abca754842376d4a1",
+    "lr::record_outputs/sst2_lr_0_1_seed42_attack_test_scores.csv": "fd22000401688c679c3428990e8316a957bf703ce53f8109d60e993c9461947e",
+    "lr::record_outputs/sst2_lr_0_3_seed42_attack_test_scores.csv": "395edcd22e68211611156b4cfc821321bb690368d94e2052f9511e10955c6495",
+    "lr::record_outputs/sst2_lr_1_0_seed42_attack_test_scores.csv": "81b8a981e51a0fe3553a953d512e531739a8d8901baac3effd7922d5b0a9a72b",
+    "lr::record_outputs/sst2_lr_10_0_seed42_attack_test_scores.csv": "6abafd160b9cc261c8adfb55fe14c567b291bcfc9d1ae79d698e8a4a203d83ce",
+    "distilbert::sst2_distilbert_attack_test_metrics_seed42.csv": "6f142d33eb5e0bbe4b3fd9a38a9c1c9f964056d15761d68af5be4343ff51542e",
+    "distilbert::sst2_distilbert_transferred_threshold_metrics_seed42.csv": "18808fbb7fb261f24f2cb8b7254e1d73711b1d2abb2c96c8636f94e4fb522dd6",
+    "distilbert::sst2_distilbert_e1_fp16_seed42_attack_test_scores.csv": "f8c591873f8c584d9f7cebd6200db843334bddf60b4df33c8a96b5bbed090b37",
+    "distilbert::sst2_distilbert_e2_fp16_seed42_attack_test_scores.csv": "d8aad61d01259e062e938fc55b24cad84521ee3057a19e882dba284f327d6a63",
+    "distilbert::sst2_distilbert_e3_fp16_seed42_attack_test_scores.csv": "7db91ca23c0882c9a74f33bbbe3a4084d06587dcb746100b92593cd7b2a7ea60",
+    "lr::checksum_metadata": "fdeff1a200dbb5a47b4d4aaaf61751d7df668c1b9b0ced5bbc766bbebfffec43",
+    "distilbert::manifest": "a658d92d1e6ffa01683bead56f9291b5591d8ef060e21cb78ccbd927ec9b026a",
+    "distilbert::status": "2cbc736ebcc1cb32e4da38a9f854ecc733c272ae88dd4a8e272243a5af2bd52c"
+  },
+  "protected_input_hashes_after": {
+    "lr::sst2_lr_attack_threshold_transfer.csv": "59151506110abf6e3f98b3b5d6e98372a575d556a58b106abca754842376d4a1",
+    "lr::record_outputs/sst2_lr_0_1_seed42_attack_test_scores.csv": "fd22000401688c679c3428990e8316a957bf703ce53f8109d60e993c9461947e",
+    "lr::record_outputs/sst2_lr_0_3_seed42_attack_test_scores.csv": "395edcd22e68211611156b4cfc821321bb690368d94e2052f9511e10955c6495",
+    "lr::record_outputs/sst2_lr_1_0_seed42_attack_test_scores.csv": "81b8a981e51a0fe3553a953d512e531739a8d8901baac3effd7922d5b0a9a72b",
+    "lr::record_outputs/sst2_lr_10_0_seed42_attack_test_scores.csv": "6abafd160b9cc261c8adfb55fe14c567b291bcfc9d1ae79d698e8a4a203d83ce",
+    "distilbert::sst2_distilbert_attack_test_metrics_seed42.csv": "6f142d33eb5e0bbe4b3fd9a38a9c1c9f964056d15761d68af5be4343ff51542e",
+    "distilbert::sst2_distilbert_transferred_threshold_metrics_seed42.csv": "18808fbb7fb261f24f2cb8b7254e1d73711b1d2abb2c96c8636f94e4fb522dd6",
+    "distilbert::sst2_distilbert_e1_fp16_seed42_attack_test_scores.csv": "f8c591873f8c584d9f7cebd6200db843334bddf60b4df33c8a96b5bbed090b37",
+    "distilbert::sst2_distilbert_e2_fp16_seed42_attack_test_scores.csv": "d8aad61d01259e062e938fc55b24cad84521ee3057a19e882dba284f327d6a63",
+    "distilbert::sst2_distilbert_e3_fp16_seed42_attack_test_scores.csv": "7db91ca23c0882c9a74f33bbbe3a4084d06587dcb746100b92593cd7b2a7ea60",
+    "lr::checksum_metadata": "fdeff1a200dbb5a47b4d4aaaf61751d7df668c1b9b0ced5bbc766bbebfffec43",
+    "distilbert::manifest": "a658d92d1e6ffa01683bead56f9291b5591d8ef060e21cb78ccbd927ec9b026a",
+    "distilbert::status": "2cbc736ebcc1cb32e4da38a9f854ecc733c272ae88dd4a8e272243a5af2bd52c"
+  },
+  "outputs": {
+    "all_primary": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\reviewer1_threshold_comparison_seed42\\reviewer1_threshold_selection_comparison_all_primary.csv",
+    "global_loss": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\reviewer1_threshold_comparison_seed42\\reviewer1_threshold_selection_comparison_global_loss.csv",
+    "validation": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\reviewer1_threshold_comparison_seed42\\reviewer1_threshold_selection_validation.csv"
+  }
+}

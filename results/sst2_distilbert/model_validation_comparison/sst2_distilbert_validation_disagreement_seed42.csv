@@ -1,0 +1,4 @@
+first_epochs,second_epochs,record_count,prediction_disagreement_count,prediction_disagreement_rate
+1,2,5000,124,0.0248
+1,3,5000,159,0.0318
+2,3,5000,63,0.0126

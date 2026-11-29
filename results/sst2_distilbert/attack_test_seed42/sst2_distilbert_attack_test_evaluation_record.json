@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "created_utc": "2026-09-26T01:38:40.225595+00:00",
+  "evaluation": "sst2_distilbert_held_out_attack_test",
+  "script": {
+    "path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\evaluate_sst2_distilbert_attack_test.py",
+    "sha256": "ba51230aa3df63ff5ac1821f5290536cde10aa16c781bd2d5d185e2099ce5d82"
+  },
+  "frozen_inputs": {
+    "split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+    "attack_test_manifest_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\data_splits\\sst2_corrected_seed42\\sst2_attack_test_manifest.csv",
+    "attack_test_manifest_sha256": "4607136fc878690c2f192b4da32d92f5d62bd6468849ad8f03c8cfe200eac166",
+    "step7_bundle_sha256": "a611d5a9927a795d087d7f0c000f286a604c3538baa699c8dc5990f8e582e8e4",
+    "step8_bundle_sha256": "6d8bc1fa555e4bc6718817ac3d6066520879a43c96c298e8d4858dd300289fef",
+    "attack_scores_module_sha256": "80ac5f551b828a9c950724fb6d1c66261d25c6dc41dedf484c270021d232c854",
+    "attack_metrics_module_sha256": "f7374156b0d56b57b3b153c99b6d581e66fd52bd7fbb187f57f92cf2b18da023",
+    "run_bundles": {
+      "1": "85f7f207a14acdc4b09266f5aa43420780d4a7f5ed7f416407aebf293d0c79fb",
+      "2": "3890f15e9aecd49d3c04ceb7b5eb1a16b62110911a2b54ebe12f42aee1adc67f",
+      "3": "9bf8fa2806d9ad6c87625951c1d2e34aa68ad4ace7b6f148e00b6417ca841312"
+    }
+  },
+  "held_out_attack_test": {
+    "record_count": 10000,
+    "member_count": 5000,
+    "nonmember_count": 5000,
+    "class_counts_per_membership": {
+      "0": 2211,
+      "1": 2789
+    }
+  },
+  "fixed_evaluation_configuration": {
+    "precision": "fp16",
+    "global_eval_batch_size": 16,
+    "maximum_sequence_length": 128,
+    "training_strategy": "Single-process two-GPU torch.nn.DataParallel",
+    "selected_gpu_ids": [
+      0,
+      1
+    ],
+    "seed": 42
+  },
+  "threshold_policy": {
+    "operating_thresholds_selected_on_attack_test": false,
+    "all_36_operating_thresholds_transferred_unchanged": true,
+    "operating_threshold_source": "Step 8 attack calibration only",
+    "test_roc_auc_threshold_free": true,
+    "test_roc_low_fpr_diagnostics_are_evaluation_only": true,
+    "test_roc_low_fpr_thresholds_not_saved_or_used_as_operating_thresholds": true
+  },
+  "bootstrap": {
+    "method": "stratified percentile bootstrap",
+    "iterations": 2000,
+    "confidence_level": 0.95,
+    "random_seed": 42
+  },
+  "cuda": {
+    "cuda_available": true,
+    "cuda_runtime": "13.2",
+    "cuda_visible_devices": "0,1",
+    "device_count": 2,
+    "devices": [
+      {
+        "logical_device_index": 0,
+        "name": "NVIDIA RTX A2000 12GB",
+        "total_memory_bytes": 12878086144
+      },
+      {
+        "logical_device_index": 1,
+        "name": "NVIDIA RTX A2000 12GB",
+        "total_memory_bytes": 12878086144
+      }
+    ]
+  },
+  "outputs": {
+    "score_files": {
+      "sst2_distilbert_e1_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_e1_fp16_seed42_attack_test_scores.csv",
+      "sst2_distilbert_e2_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_e2_fp16_seed42_attack_test_scores.csv",
+      "sst2_distilbert_e3_fp16_seed42": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_e3_fp16_seed42_attack_test_scores.csv"
+    },
+    "metrics_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_attack_test_metrics_seed42.csv",
+    "transferred_threshold_metrics_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_transferred_threshold_metrics_seed42.csv",
+    "primary_summary_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_test_seed42\\sst2_distilbert_attack_test_primary_summary_seed42.csv"
+  },
+  "validation": {
+    "all_three_frozen_models_evaluated": true,
+    "score_metric_rows": 12,
+    "transferred_threshold_rows": 36,
+    "primary_summary_rows": 9,
+    "all_record_outputs_saved": true,
+    "all_thresholds_unchanged": true,
+    "class_conditional_references_reused_unchanged": true,
+    "no_retraining": true,
+    "model_configurations_remain_frozen": true
+  }
+}

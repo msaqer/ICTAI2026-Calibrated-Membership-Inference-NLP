@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-07-19T17:08:07.911148+00:00",
+  "artifact_count": 11,
+  "bundle_sha256": "9bf8fa2806d9ad6c87625951c1d2e34aa68ad4ace7b6f148e00b6417ca841312",
+  "files": [
+    {
+      "relative_path": "checkpoints\\epoch_1.pt",
+      "size_bytes": 803609524,
+      "sha256": "4d94f0e5a228319484c40ae09f6982f941d536a917b3772540b217b2dfc3d2ed"
+    },
+    {
+      "relative_path": "checkpoints\\epoch_2.pt",
+      "size_bytes": 803609524,
+      "sha256": "293a367f231688c11f189203c148f87da2c90d1fed5729c2a88bf4154cabee8a"
+    },
+    {
+      "relative_path": "checkpoints\\epoch_3.pt",
+      "size_bytes": 803609524,
+      "sha256": "26a52d8c41564eb6633d6f1001552f33118d43a4157eb26a784784430d0dad5f"
+    },
+    {
+      "relative_path": "final_model\\config.json",
+      "size_bytes": 746,
+      "sha256": "f419f61725bdd50fa35a6ad3d589b7e3973577d8d37405703d72bdceb4be84e8"
+    },
+    {
+      "relative_path": "final_model\\model.safetensors",
+      "size_bytes": 267832560,
+      "sha256": "c428c8ea38dfc08d9fb7e88ac0dbda9ceba019ff9185b4b577d54ec03fbbe1cb"
+    },
+    {
+      "relative_path": "final_model\\tokenizer.json",
+      "size_bytes": 711661,
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+    },
+    {
+      "relative_path": "final_model\\tokenizer_config.json",
+      "size_bytes": 336,
+      "sha256": "c5e19a8504461b09408a8d30aa9411ea95ddd07c18dec628a79cac6b5722739d"
+    },
+    {
+      "relative_path": "model_validation_record_outputs.csv",
+      "size_bytes": 751547,
+      "sha256": "adb1c6a3a7b59a6979a7224093bed956e3016ee25e59e7df3cdc7bafb7bd0e9d"
+    },
+    {
+      "relative_path": "run.log",
+      "size_bytes": 2012,
+      "sha256": "dcd3e9ebe13c9daf95eb5bdf6334962c1fef0216f63fe2dee224d5285b9893d1"
+    },
+    {
+      "relative_path": "run_status.json",
+      "size_bytes": 7749,
+      "sha256": "4154b006f32bbde9c2fe766fdd5fa0e625da6f26cb957500926e327952c987d5"
+    },
+    {
+      "relative_path": "training_history.json",
+      "size_bytes": 3538,
+      "sha256": "60317863840ee2b1710e5c602eedc0858e3a0778fd734edf1d2c33252b83b310"
+    }
+  ]
+}

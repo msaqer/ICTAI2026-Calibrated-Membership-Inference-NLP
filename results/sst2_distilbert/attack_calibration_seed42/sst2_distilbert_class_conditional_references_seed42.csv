@@ -1,0 +1,7 @@
+class_label,reference_membership_label,reference_count,reference_loss_mean,reference_loss_standard_deviation,applied_loss_scale,run_id,epochs,model_family,model_seed,reference_source
+0,0,2211,0.18513113693969288,0.7054558029589946,0.7054558029589946,sst2_distilbert_e1_fp16_seed42,1,DistilBERT,42,attack_calibration_nonmembers_only
+1,0,2789,0.18272667091051278,0.6953517159497267,0.6953517159497267,sst2_distilbert_e1_fp16_seed42,1,DistilBERT,42,attack_calibration_nonmembers_only
+0,0,2211,0.21107360714134618,0.9263502232051545,0.9263502232051545,sst2_distilbert_e2_fp16_seed42,2,DistilBERT,42,attack_calibration_nonmembers_only
+1,0,2789,0.16312762573603803,0.7895719380141294,0.7895719380141294,sst2_distilbert_e2_fp16_seed42,2,DistilBERT,42,attack_calibration_nonmembers_only
+0,0,2211,0.23861710209421128,1.0754095869386153,1.0754095869386153,sst2_distilbert_e3_fp16_seed42,3,DistilBERT,42,attack_calibration_nonmembers_only
+1,0,2789,0.1959080869596538,0.9494611016811135,0.9494611016811135,sst2_distilbert_e3_fp16_seed42,3,DistilBERT,42,attack_calibration_nonmembers_only

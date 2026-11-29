@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-07-21T01:51:44.333231+00:00",
+  "artifact_count": 10,
+  "bundle_sha256": "a611d5a9927a795d087d7f0c000f286a604c3538baa699c8dc5990f8e582e8e4",
+  "files": [
+    {
+      "relative_path": "evaluation_status.json",
+      "size_bytes": 1862,
+      "sha256": "87c5b75dc435e68ab2fd10cc72c28e50524ab151a693a8dc262146b10b244ba5"
+    },
+    {
+      "relative_path": "sst2_distilbert_attack_calibration_evaluation_record.json",
+      "size_bytes": 8826,
+      "sha256": "066eec920cf088719cf003136cb268172e879e6159a6db5ba92def769704a91c"
+    },
+    {
+      "relative_path": "sst2_distilbert_attack_calibration_summary_seed42.csv",
+      "size_bytes": 2240,
+      "sha256": "39136472d59e40fab604580ac29964458ad6d44a48a6bc411c0e650e23549b88"
+    },
+    {
+      "relative_path": "sst2_distilbert_class_conditional_references_seed42.csv",
+      "size_bytes": 1083,
+      "sha256": "5a46d90ba76bd668f87886785aa1e6468879c9ac7f03b259c1801206f6bef1bb"
+    },
+    {
+      "relative_path": "sst2_distilbert_e1_fp16_seed42_attack_calibration_scores.csv",
+      "size_bytes": 5270260,
+      "sha256": "e47f1fbdab6731650c41bb55b898fb3d28c0e6dce3c4810c43df70f82bc862a4"
+    },
+    {
+      "relative_path": "sst2_distilbert_e1_fp16_seed42_class_conditional_reference.csv",
+      "size_bytes": 484,
+      "sha256": "e104d5548d201ba31b210c4d56b8a559927515e8e6643c8b6c3eb7c6e584529e"
+    },
+    {
+      "relative_path": "sst2_distilbert_e2_fp16_seed42_attack_calibration_scores.csv",
+      "size_bytes": 5303053,
+      "sha256": "2309d0830b25d52e97bacbef75259cb9f7fe07809a174d4c4bf24cc826490cd7"
+    },
+    {
+      "relative_path": "sst2_distilbert_e2_fp16_seed42_class_conditional_reference.csv",
+      "size_bytes": 484,
+      "sha256": "f421beb95ac5cc179d9a9f068afe20af1d03dc3a56214f30228a1f4b582ddbc2"
+    },
+    {
+      "relative_path": "sst2_distilbert_e3_fp16_seed42_attack_calibration_scores.csv",
+      "size_bytes": 5324573,
+      "sha256": "8985749b2f9f7ac75694d02633820d8777801228a27e95ffb91c6966e002c3ba"
+    },
+    {
+      "relative_path": "sst2_distilbert_e3_fp16_seed42_class_conditional_reference.csv",
+      "size_bytes": 483,
+      "sha256": "91d4704c5286791e213dbcab47acce97b368433b1d21583b3e62d7be6d62b2bf"
+    }
+  ]
+}

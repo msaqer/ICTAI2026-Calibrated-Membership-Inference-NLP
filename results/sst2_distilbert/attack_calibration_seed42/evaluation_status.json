@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "created_utc": "2026-07-21T01:49:35.529230+00:00",
+  "evaluation": "sst2_distilbert_attack_calibration_score_generation",
+  "evaluator_script_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\evaluate_sst2_distilbert_attack_calibration.py",
+  "evaluator_script_sha256": "519c7656a057c6034bd487a0a8b0278ac540475f197eadf9ca51efd6eea38407",
+  "attack_scores_module_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\src\\attack_scores.py",
+  "attack_scores_module_sha256": "80ac5f551b828a9c950724fb6d1c66261d25c6dc41dedf484c270021d232c854",
+  "final_utility_test_accessed_in_step7": false,
+  "attack_calibration_manifest_accessed": true,
+  "attack_test_manifest_accessed": false,
+  "thresholds_selected": false,
+  "completed_utc": "2026-07-21T01:51:44.315074+00:00",
+  "frozen_run_ids": [
+    "sst2_distilbert_e1_fp16_seed42",
+    "sst2_distilbert_e2_fp16_seed42",
+    "sst2_distilbert_e3_fp16_seed42"
+  ],
+  "attack_calibration_record_count": 10000,
+  "summary_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_attack_calibration_summary_seed42.csv",
+  "combined_reference_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_class_conditional_references_seed42.csv",
+  "evaluation_record_path": "C:\\ML\\MembershipAttack_CARS2026\\CARS2026\\results\\sst2_distilbert\\attack_calibration_seed42\\sst2_distilbert_attack_calibration_evaluation_record.json",
+  "checks": {
+    "all_three_models_evaluated": true,
+    "all_three_used_both_gpus": true,
+    "all_score_outputs_saved": true,
+    "all_class_references_saved": true,
+    "thresholds_not_selected": true,
+    "attack_test_manifest_not_accessed": true,
+    "configurations_remain_frozen": true
+  }
+}

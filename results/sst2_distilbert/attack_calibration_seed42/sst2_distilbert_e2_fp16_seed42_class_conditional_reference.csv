@@ -1,0 +1,3 @@
+class_label,reference_membership_label,reference_count,reference_loss_mean,reference_loss_standard_deviation,applied_loss_scale,run_id,epochs,model_family,model_seed,reference_source
+0,0,2211,0.21107360714134618,0.9263502232051545,0.9263502232051545,sst2_distilbert_e2_fp16_seed42,2,DistilBERT,42,attack_calibration_nonmembers_only
+1,0,2789,0.16312762573603803,0.7895719380141294,0.7895719380141294,sst2_distilbert_e2_fp16_seed42,2,DistilBERT,42,attack_calibration_nonmembers_only

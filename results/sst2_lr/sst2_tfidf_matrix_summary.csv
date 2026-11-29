@@ -1,0 +1,6 @@
+dataset_role,row_count,feature_count,nonzero_value_count,matrix_density,zero_vector_count,zero_vector_rate,mean_nonzero_features_per_record,maximum_nonzero_features_per_record
+target_train,52349,20000,323289,0.0003087824027202048,1310,0.025024355766108234,6.175648054404095,48
+model_validation,5000,20000,28394,0.00028394,142,0.0284,5.6788,46
+final_utility_test,872,20000,6891,0.00039512614678899083,2,0.0022935779816513763,7.902522935779817,24
+attack_calibration,10000,20000,58894,0.00029447,312,0.0312,5.8894,48
+attack_test,10000,20000,58630,0.00029315,297,0.0297,5.863,45

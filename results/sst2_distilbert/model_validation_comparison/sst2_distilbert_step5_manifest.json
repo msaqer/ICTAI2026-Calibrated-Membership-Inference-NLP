@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "artifact_count": 4,
+  "files": [
+    {
+      "relative_path": "sst2_distilbert_validation_comparison_seed42.csv",
+      "sha256": "47232533fee45a96b68f3612a6dd81d31ed69832696370018228a9191f0a65ed"
+    },
+    {
+      "relative_path": "sst2_distilbert_epoch_trajectories_seed42.csv",
+      "sha256": "210ae3a45fa30ce542dc18d75dc1c932cb1591dc77242686ff846c2fcb62feae"
+    },
+    {
+      "relative_path": "sst2_distilbert_validation_disagreement_seed42.csv",
+      "sha256": "3ca745d71841af91ac79c1a18fd8f4e59acddd62983717943fa95659a0cc9969"
+    },
+    {
+      "relative_path": "sst2_distilbert_frozen_evaluation_plan_seed42.json",
+      "sha256": "a377424e32d46b4e5ede8f376656f20ed1e62917a8242b1bad4b9e41cd80f5f0"
+    }
+  ],
+  "bundle_sha256": "6457763e34bb3035070f0c80a2f3b024f7dce2b08fc47227afa13492ac111f10"
+}

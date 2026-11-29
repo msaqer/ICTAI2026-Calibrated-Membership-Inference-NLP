@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-07-14T18:44:11.742204+00:00",
+  "experiment_name": "CARS2026_SST2_Logistic_Regression_Sweep",
+  "artifact_count": 37,
+  "checksum_algorithm": "SHA-256",
+  "experiment_bundle_sha256": "0222bbc9f63bffb71000283a243dfd037ff39505ffdf829cc53a96dde1e6fca9",
+  "source_split_bundle_sha256": "6029ce64156fa13a010c3461db5db8e5affc5b2ea9380a4bfda34ee8163796a9",
+  "all_final_validation_checks_passed": true,
+  "final_validation_check_count": 31
+}

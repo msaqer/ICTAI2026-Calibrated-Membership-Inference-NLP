@@ -1,0 +1,43 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "global_step": 3272,
+      "optimizer_steps_this_epoch": 3272,
+      "mean_training_loss": 0.23971429240162892,
+      "mean_gradient_norm_before_clip": 8.385210635960284,
+      "amp_retry_count": 3,
+      "minimum_successful_grad_scale": 16384.0,
+      "learning_rate_after_epoch": 0.0,
+      "training_device_marker_counts": {
+        "0": 26175,
+        "1": 26174
+      },
+      "validation_device_markers": [
+        0,
+        1
+      ],
+      "validation": {
+        "record_count": 5000,
+        "accuracy": 0.937,
+        "macro_f1": 0.9363030818267597,
+        "cross_entropy_loss": 0.19177632749781479
+      },
+      "elapsed_seconds": 583.3094953999971,
+      "gpu_memory": {
+        "0": {
+          "allocated_bytes": 1146354176,
+          "reserved_bytes": 1753219072,
+          "peak_allocated_bytes": 1545167360,
+          "peak_reserved_bytes": 1753219072
+        },
+        "1": {
+          "allocated_bytes": 67108864,
+          "reserved_bytes": 752877568,
+          "peak_allocated_bytes": 729290240,
+          "peak_reserved_bytes": 752877568
+        }
+      }
+    }
+  ]
+}
