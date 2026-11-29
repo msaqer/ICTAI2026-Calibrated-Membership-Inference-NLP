@@ -23,6 +23,14 @@ authors:
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/msaqer/ICTAI2026-Calibrated-Membership-Inference-NLP"
+doi: 10.5281/zenodo.24662953
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24662953
+    description: Concept DOI for all versions; resolves to the latest version
+  - type: doi
+    value: 10.5281/zenodo.24662954
+    description: Version 1.0.0, the release that matches the paper
 keywords:
   - membership inference attacks
   - NLP privacy

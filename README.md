@@ -1,5 +1,7 @@
 # Calibrated Membership Inference Auditing of NLP Text Classifiers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24662953.svg)](https://doi.org/10.5281/zenodo.24662953)
+
 Code, data splits, and results for the paper:
 
 M. Abusaqer, "Calibrated Membership Inference Auditing of NLP Text Classifiers," 38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI), Boca Raton, FL, USA, November 2026 (to appear).
@@ -146,6 +148,8 @@ These hashes are the ones recorded in the run manifests. With the files in place
   note      = {To appear}
 }
 ```
+
+The code, split records, and results are archived on Zenodo. Version 1.0.0, the release that matches the paper, has the DOI [10.5281/zenodo.24662954](https://doi.org/10.5281/zenodo.24662954). The DOI [10.5281/zenodo.24662953](https://doi.org/10.5281/zenodo.24662953) covers all versions and always resolves to the latest one. The DistilBERT weights have their own record, [10.5281/zenodo.24662562](https://doi.org/10.5281/zenodo.24662562).
 
 GitHub's "Cite this repository" link reads the same information from `CITATION.cff`.
 
